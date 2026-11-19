@@ -1,5 +1,6 @@
 brew "pam-u2f"
 brew "sane-backends"
 brew "img2pdf"
+brew "flac"
 cask "jump-desktop-connect"
 cask "musicbrainz-picard"
